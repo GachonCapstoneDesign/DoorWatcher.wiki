@@ -16,19 +16,13 @@ Project Name : DoorWatcher
 유저가 스마트폰 어플리케이션을 켜면 실시간으로 현관문 앞 상황을 스트리밍 받을 수 있습니다. 
 이러한 과정을 통해서 유저는 자기 집 앞의 상황을 파악할 수 있고 기존의 보안을 좀 더 강화해주는 서비스를 받을 수 있습니다.  
 
-이 서비스를 위해서는 다음과 같은 과정이 필요합니다.
+이 서비스를 위해서는 다음과 같은 과정이 필요합니다.  
 
 1. 라즈베리 파이 OS 설치 및 서비스를 이용하기위한 라이브러리를 설치합니다.  
 2. 라즈베리파이 IP를 외부망에서 접근 가능하도록 설정합니다.  
 
-또한 저희의 기능을 분리해서 필요한 모듈별로 사용할 수 있게 나눴습니다.
-1. 라즈베리파이 카메라로  
+또한 저희의 기능을 분리해서 필요한 모듈별로 사용할 수 있게 나눴습니다.  
+1. 라즈베리파이 카메라로 촬영하는 장면을 스마트폰으로 실시간 스트리밍  
 2. 라즈베리파이 카메라로 이미지 프로세싱을 통한 움직임 감지
 
 
-
-
-This resource explains how to install a Raspberry Pi operating system 
-
-Please refer to the following URL 
-https://www.raspberrypi.org/documentation/installation/installing-images/
