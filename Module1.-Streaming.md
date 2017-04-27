@@ -14,5 +14,5 @@ Android project에 들어가서 StreamingActivity.java를 엽니다.
 ![](http://pesang72.cafe24.com/img/ipad.png)  
 위 부분에 IP Address를 자신의 라즈베리파이 IP Address로 변경합니다.  
 또한 Login Activity에 들어가면 비밀번호와 아이뒤 설정을 할 수있습니다.  
-기본값으로 "", "" 으로 설정되어 있습니다.  
+기본값으로 id : "", pwd : "" 으로 설정되어 있습니다.  
 이제 프로젝트를 자신의 스마트폰에 설치하고 라즈베리파이에서 app.py를 실행하게 되면 스마트폰 엡을 키는것으로 스트리밍이 가능합니다.  
