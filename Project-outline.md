@@ -22,7 +22,7 @@ Project Name : DoorWatcher
 2. 라즈베리파이 IP를 외부망에서 접근 가능하도록 설정합니다.  
 
 또한 저희의 기능을 분리해서 필요한 모듈별로 사용할 수 있게 나눴습니다.  
-
+1. Instructions on how to use the DoorWatcher project
 2. 라즈베리파이 카메라로 촬영하는 장면을 스마트폰으로 실시간 스트리밍  
 3. 라즈베리파이 카메라로 이미지 프로세싱을 통한 움직임 감지
 
