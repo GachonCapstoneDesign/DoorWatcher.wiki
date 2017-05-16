@@ -1,14 +1,48 @@
- -- 라즈베리파이의 카메라를 이용해서 스트리밍하는 장면을 스마트폰으로 스트리밍 합니다.  
+## Summary:  
+라즈베리파이의 카메라를 이용해서 스트리밍하는 장면을 스마트폰으로 스트리밍 합니다.  
 
-프로젝트 파일은 Module_1 에 python File 과 Android file이 있습니다.  
+## Introduction
+저희가 제공하는 Streaming 을 이용하기 위해 사용해야 하는 파일은 다음과 같습니다.
+> python file
+> ---  
+>> app.py  
+>> camera.py  
 
-먼저 파이썬 코드를 살펴보면 app.py 와 camera.py 파일이 그리고 temporates에 index.html 파일이 있습니다.  
+> HTML file  
+> ---  
+>> index.html
 
-최초에 라즈베리파이에서 app.py 를 실행합니다. 이 파일을 실행하게되면 라즈베리파이 자체적으로 웹서버를 열게됩니다.  
-카메라에서 찍는 장면을 자체적으로 연 웹서버에 index.html 을 띄우고 여기에 이미지를 계속 바꿔주는 식으로 웹을 통한 스트리밍을 제공합니다.
+> Android file
+> ---
+>>SplashActivity.java  
+>>MainActivity.java  
+>>StreamingActivity.java  
+>>GCMBroadcastReceiver.java  
+>>QuickstartPreferences.java	  
+>>RegistrationIntentService.java  	
+
+이 코드는 현재 깃허브에 올려놨습니다.
+- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_2). 하이퍼링크를 클릭하시면 깃허브 페이지로 이동합니다.  
+  
+  
+  
+#### 1.외부망에서 접근 가능하도록 설정합니다. #####    
+>이때 외부망에서 라즈베리파이에 접근하기위해선 라즈베리파이에 연결된 인터넷의 IP address를 외부망에서 접속할 수 있게 설정해 놓습니다.  
+외부망에서 접속 가능하게 설정하는 방법은 아래 URL을 클릭하시면 자세하게 설명되어 있습니다.
+- 설명을 보고싶으시면 [URL](http://studyforus.tistory.com/27)을 클릭해 주세요.  
+  
+#### 2.라즈베리파이에서 app.py 를 실행합니다.  #####  
+> 이 파일을 실행하게되면 라즈베리파이 자체적으로 웹서버를 열게됩니다.  
+열어놓은 웹서버에 접근 요청이 오면 요청자에게 templates 폴더속의 index.html을 띄워줍니다.  
+또한 라즈베리파이 카메라 모듈이 찍는 frame을 index.html에 띄워줍니다. 
+계속해서 카메라 모듈에서 찍는 화면을 index.html에 띄워주는걸 유저가 봄으로써 스트리밍이 이루어집니다.
+
 이때 웹에 Access 요청이 오면 스트리밍이 되므로 라즈베리파이의 부하를 줄여줍니다.  
-웹의 접근은  [라즈베리 파이 IP주소]:5000으로 합니다. 이때 외부망에서 라즈베리파이에 접근하기위해선 라즈베리파이에 연결된 인터넷의 IP address를 외부망에서 접속할 수 있게 설정해 놓습니다. 이 설정방법은 아래 URL을 참고합니다.  
-http://studyforus.tistory.com/27   
+
+웹의 접근은  ```[라즈베리 파이 IP주소]:5000``` 으로 합니다.  
+
+
+
 
 Android project에 들어가서 StreamingActivity.java를 엽니다.  
 ```java
