@@ -2,11 +2,11 @@
 라즈베리파이의 카메라를 이용해서 스트리밍하는 장면을 스마트폰으로 스트리밍 합니다.  
 
 ## function ##   
-> Streaming  
-> Unsuspected person detection  
-> Push message  
-> DefaultSetting
-
+- [Streaming](#streaming)
+- [Unsuspected_Person_Detection](#unsuspected_person_detection)
+- [Pushmessage](#pushmessage)
+- [DefaultSetting](#defaultsetting)
+  
 이 코드는 현재 깃허브에 올려놨습니다.
 - [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_1). 하이퍼링크를 클릭하시면 깃허브 페이지로 이동합니다.  
   
@@ -17,11 +17,11 @@
 라즈베리파이 카메라를 통해서 현관문 앞의 상황을 스트리밍 합니다. 실시간으로 스트리밍 하는 장면을 스마트폰으로 지켜볼 수 있습니다.  
 
 ---
-### - Unsuspected person detection ###  
+### - Unsuspected_Person_Detection ###  
 라즈베리 파이 카메라에서 현관문을 보는 도중에 움직임이 감지되면 카운트를 세기 시작합니다. 계속되는 움직임의 변화가 있고 저희가 실제로 수 많은 테스트를 거쳐서 결정한 카운트를 넘어가면 수상한 사람이라고 판단하게 됩니다.  
   
 ---
-### - Pushmessage ###  
+### - PushMessage ###  
 수상한 사람이라고 판단하게 되면 라즈베리파이 카메라에서 서버로 message를 보냅니다. 이때 서버에서 메시지를 받으면 서버에 기록해놓은 토큰번호로 ㅔㅔPushMessage를 보내게 됩니다. 이를 App에서 Broadcast 로 잡아내어 유저에게 팝업을 띄워줍니다.  
 
 ---  
