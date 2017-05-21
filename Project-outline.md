@@ -6,16 +6,18 @@ From the moment your house is empty, the house is not perfect from external thre
 Door locks, which are the most used as security devices, are easily penetrated by electric shockers and strong impacts.
 But it costs too much to use an outside security company.
 So we introduce ways to enhance security at a reasonable cost.
-
+<br/><br/>
 
 The core of our project is to do image processing of the situation in front of the front door and detect suspicious people according to our algorithms.
 When detected, it sends an warning message to the user's smartphone and enables real-time streaming to the user's application.
+<br/><br/>
 
 To use this system, you only need a smartphone to view streaming screen, Raspberry pi, and camera module.
 First, install the camera module of the raspberry pi to the side of front of the entrance door.
 If motion is detected, our algorithms will work, and if the condition is met, the message will be sent to the user on the smartphone.
 When the user turns on the smartphone application, the situation in front of the front door can be streamed in real time.
 Through this process, the user can understand the situation in front of his / her home and receive services that enhance the existing security.
+<br/><br/>
 
 The following process is required for this service.  
 
@@ -23,6 +25,7 @@ The following process is required for this service.
 >2. Set Raspberry Pi IP to be accessible from external network. 
 
 
+<br/><br/>
 In addition, we separated our functions so that they can be used by the required modules.
 >1. Instructions on how to use the DoorWatcher project
 >2. Live streaming scenes from a raspberry pi camera on your smartphone
