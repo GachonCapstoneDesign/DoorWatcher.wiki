@@ -38,7 +38,7 @@ Now download the OpenCV and unzip it.
 wget -O openCV2.4.9.zip http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/opencv 2.4.9.zip/download
 unzip openCV-2.4.9.zip  
 ```  
-
+  
 If you do not have the unzip package, install it through ```sudo apt-get install unzip```.
 ---
 Now go to the folder where you unzipped and go through the following process.
