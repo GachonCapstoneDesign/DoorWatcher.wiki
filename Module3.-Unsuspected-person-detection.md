@@ -64,7 +64,9 @@ sudo make install
 이 코드는 현재 깃허브에 올려놨습니다.
 - [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_3). 하이퍼링크를 클릭하시면 깃허브 페이지로 이동합니다.  
 
-파이썬에서 doorwatcher.py를 실행시키면 
+파이썬에서 doorwatcher.py를 실행시키면 카메라가 처음 찍은 화면을 기준으로 잡습니다.
+화면에서 이미지 프레임이 변경되게 되면 자체적으로 카운트를 세기 시작합니다 (최대 100까지 카운트하게 설정했습니다.)
+화면에서 움직임이 없어지면 카운트를 초기화합니다.
 
 
 ## Videos  
