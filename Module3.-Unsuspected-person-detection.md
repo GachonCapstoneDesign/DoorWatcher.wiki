@@ -73,4 +73,4 @@ sudo make install
 
 **Youtube**  
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=7yHnvUlrdjw "Video Title")
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/1.png)](https://www.youtube.com/watch?v=7yHnvUlrdjw "Video Title")
