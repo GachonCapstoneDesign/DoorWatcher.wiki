@@ -38,5 +38,16 @@ sudo apt-get upgrade
 wget -O openCV2.4.9.zip http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/opencv 2.4.9.zip/download
 unzip openCV-2.4.9.zip  
 ```  
-
+---  
 만약 unzip패키지가 없다면 ```sudo apt-get install unzip``` 를 통해 설치합니다.
+
+---
+이제 압축을 해제한 폴더로 들어가서 다음과 같은 과정을 거칩니다.
+
+``` 
+cd openCV-2.4.9
+cmake .
+make -j4
+```   
+cmake가 시스템에 설치된 패키지들을 확인하여 빌드를 위한 Makefile을 자동으로 생성합니다.  
+그다음 make -j4를 통해서 빌드를 수행합니다.  
