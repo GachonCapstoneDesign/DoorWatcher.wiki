@@ -2,7 +2,7 @@
 Streaming scenes using a camera of Raspberry Pie to your smartphone.
 
 ## Introduction
-저희가 제공하는 Streaming 을 이용하기 위해 사용해야 하는 파일은 다음과 같습니다.
+Here are the files we need to use to use streaming.
 > python file
 > ---  
 >> app.py  
@@ -21,8 +21,9 @@ Streaming scenes using a camera of Raspberry Pie to your smartphone.
 >>QuickstartPreferences.java	  
 >>RegistrationIntentService.java  	
 
-이 코드는 현재 깃허브에 올려놨습니다.
-- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_2). 하이퍼링크를 클릭하시면 깃허브 페이지로 이동합니다.  
+This code is now on the github.
+- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_2). 
+Click the hyperlink to go to the github repository
   
   
   
