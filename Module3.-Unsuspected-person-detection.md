@@ -3,7 +3,7 @@
 먼저 라즈베리파이에서 OpenCV 를 사용화기 위해선 다음과 같은 과정이 필요합니다.  
 
 
-1. Installing  
+## 1. Installing  
 라즈베리파이에 다음 OpenCV를 설치해야합니다.  
 먼저 라즈베리파이에 설치된 기본 패키지들을 업데이트 합니다.  
 ```python  
@@ -52,3 +52,25 @@ make -j4
 cmake가 시스템에 설치된 패키지들을 확인하여 빌드를 위한 Makefile을 자동으로 생성합니다.  
 그다음 make -j4를 통해서 빌드를 수행합니다.  
 보통 oepncv 빌드시간은 매우 오래 걸립니다.
+빌드가 마무리되면 이제 설치를 하면 opencv의 설치가 끝납니다.
+``` 
+sudo make install
+```   
+
+설치가 완료되면 버전확인을 위해서 ``` pkg-config --modversion opencv``` 을 입력합니다.  
+
+## motion detection
+
+이 코드는 현재 깃허브에 올려놨습니다.
+- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_3). 하이퍼링크를 클릭하시면 깃허브 페이지로 이동합니다.  
+
+파이썬에서 doorwatcher.py를 실행시키면 
+
+
+## Videos  
+
+다음영상은 라즈베리파이 카메라 모듈이 아닌 노트북 카메라를 이용해서 동작하는 영상입니다.  
+
+**Youtube**  
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=7yHnvUlrdjw "Video Title")
