@@ -1,4 +1,81 @@
 ## Summary:  
+Do Streaming for the scene taken by Raspberry Pi camera through Mobile application.
+
+## function ##   
+- [Streaming](#streaming)
+- [Unsuspected_Person_Detection](#unsuspected_person_detection)
+- [Pushmessage](#pushmessage)
+- [DefaultSetting](#defaultsetting)
+  
+You can download the source code in github
+- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_1).
+hyper-link to github repository
+  
+  
+  
+  
+## Streaming
+Do streaming for the scene of the front door from Raspberry Pi camera on mobile application. Can watch the scene on real-time streaming.
+
+---
+## Unsuspected_Person_Detection  
+Raspberry Pi starts counting when motion is detected while viewing the front door from the camera. If there is a change of motion and we actually go through the threshold, which is calculated after lots of tests to get, we are judged to be suspicious.
+  
+---
+## PushMessage  
+If it is judged to be a suspicious person, the Raspberry pie camera sends a message to the server. At this time, when the server receives the message, it sends PushMessage to the token number recorded in the server. It will be broadcast in the App and pop up to the user.
+
+---  
+## DefaultSetting  
+
+#### 1. External network configuration ####   
+In order to access Raspberry Pi from external network, we set the IP address of Internet connected to Raspberry Pi to connect from external network.
+How to set up connection from external network is explained in detail by clicking URL below.
+- If you want to see an explanation, please click [URL](http://studyforus.tistory.com/27).  
+  
+#### 2. Run 'app.py' from the raspberry pi  #####
+When you run this file, Raspberry Pi will open its own web server.
+When an access request is made to the opened web server, the requestor displays index.html in the templates folder.
+It also displays the frame that the Raspberry pi camera module takes on index.html.
+The streaming is doing by the user to show the screen shot by the camera on the index.html.
+At this time, Access requests to the web streaming will reduce the load of Raspberry pi.
+Access to the web is addressed to:
+```
+[Raspberry Pi IP address]:5000
+```  
+
+#### 3. Enter the Android project and open 'StreamingActivity.java'  #####   
+```java
+browser = (WebView) findViewById(R.id.webview1);
+browser.getSettings().setJavaScriptEnabled(true);
+browser.loadUrl("http:/192.168.0.12:5000/");
+```
+In the upper part, change the IP Address to your Raspberry IP Address.
+You can also set password and id after login activity.
+The default is `` `id:" ", pwd:" "` ``.
+
+#### 4. Turn on the application and check the streaming  ####
+If you run app.py from Raspberry Pie and install the project on your smartphone and run it, you can stream it.
+
+#### 5. Sets the path for the Push Message ####
+Replace your server address with the address inside urlopen. (94 line)
+```python
+ urllib2.urlopen("http://pesang72.cafe24.com/push/GCMSender.php").read()
+```
+and inside of 'GCMSender.php' 
+```php 
+$devices = array() 
+``` 
+Put your Android token number in ().
+Upload 'GCMSender.php', 'GCMPushMessage.php' to your server.
+When you are done with this setting, you will receive a message if you detect someone suspicious at home.
+
+<br/><br/><br/>
+----------------------------------------------------------------
+----------------------------------------------------------------
+[ 한글 위키 ] 
+----------------------------------------------------------------
+## Summary:  
 라즈베리파이의 카메라를 이용해서 스트리밍하는 장면을 스마트폰으로 스트리밍 합니다.  
 
 ## function ##   
@@ -69,4 +146,3 @@ $devices = array()
 ()안에 자신의 안드로이드 토큰번호를 넣어 놓습니다.  
 자신의 서버에 GCMSender.php , GCMPushMessage.php 을 업로드 합니다.   
 이 설정을 마치면 집앞에서 수상한 사람이 감지되면 메시지를 받게 됩니다.
-
