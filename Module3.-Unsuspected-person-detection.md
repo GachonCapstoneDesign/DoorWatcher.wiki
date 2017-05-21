@@ -1,3 +1,87 @@
+We use Raspberry Pi camera to do image processing and detect suspicious people through our algorithms.
+
+First, to use OpenCV in raspberry pi, the following process is required. 
+
+
+## 1. Installing  
+You need to install the following OpenCV in the raspberry pi.
+First update the basic packages installed in the raspberry pi.
+```python  
+sudo apt-get update   
+sudo apt-get upgrade  
+```
+The list below is a required package when using OpenCV.
+>build-essential  
+>cmake  
+>pkg-config  
+>libjpeg-dev  
+>libtiff5-dev  
+>libjasper-dev  
+>libpng12-dev  
+>libavcodec-dev  
+>libavformat-dev  
+>libswscale-dev  
+>libv4l-dev  
+>libxvidcore-dev  
+>libx264-dev  
+>libgtk2.0-dev  
+>libatlas-base-dev  
+>gfortran  
+>python2.7-dev  
+>python3-dev  
+
+```sudo apt-get install {Package name}```  
+
+
+Now download the OpenCV and unzip it.
+```
+wget -O openCV2.4.9.zip http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/opencv 2.4.9.zip/download
+unzip openCV-2.4.9.zip  
+```  
+
+If you do not have the unzip package, install it through ```sudo apt-get install unzip```.
+---
+Now go to the folder where you unzipped and go through the following process.
+
+``` 
+cd openCV-2.4.9
+cmake .
+make -j4
+```   
+'cmake' checks the packages installed on your system and automatically creates a Makefile for your build.
+Then builds through make -j4.
+Usually oepncv build time is very long.
+Once the build is finished, the installation will complete the installation of opencv.
+``` 
+sudo make install
+```   
+
+When the installation is complete, type ```pkg-config --modversion opencv``` to verify the version.
+
+## motion detection
+
+This code is now on the github.
+- [Github](https://github.com/GachonCapstoneDesign/DoorWatcher/tree/master/Module_3). 
+Click the hyperlink to go to the github repository.  
+
+When you run 'doorwatcher.py' in Python, it will take the first picture taken by the camera.
+When the image frame changes on the screen, it starts counting itself (set to count up to 100).
+When the motion disappears from the screen, the count is reset.
+
+
+## Videos  
+
+The following images are images that are operated using a notebook camera, not a Raspberry pi camera module.
+
+**Youtube**  
+
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/1.png)](https://www.youtube.com/watch?v=7yHnvUlrdjw "Video Title")
+
+<br/><br/><br/>
+----------------------------------------------------------------
+----------------------------------------------------------------
+[ 한글 위키 ] 
+----------------------------------------------------------------
 라즈베리파 카메라를 이용해서 이미지 프로세싱을 하고 저희의 알고리즘을 통하여 수상한 사람을 감지합니다.  
 
 먼저 라즈베리파이에서 OpenCV 를 사용화기 위해선 다음과 같은 과정이 필요합니다.  
