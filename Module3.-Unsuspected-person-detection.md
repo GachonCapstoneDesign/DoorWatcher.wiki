@@ -75,7 +75,8 @@ The following images are images that are operated using a notebook camera, not a
 
 **Youtube**  
 
-[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/2.png)]  
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/2.png)]
+(https://www.youtube.com/watch?v=cCjrVUhupCY "Video Title")
 [![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/3.png)]
 
 <br/><br/><br/>
@@ -160,4 +161,4 @@ sudo make install
 
 **Youtube**  
 
-[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/1.png)](https://www.youtube.com/watch?v=cCjrVUhupCY "Video Title")
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/GachonCapstoneDesign/DoorWatcher/master/assets/images/2.png)](https://www.youtube.com/watch?v=cCjrVUhupCY "Video Title")
